@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image Gallery</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Image Gallery</h1>
+
+<div class="gallery">
+    <img src="images/img1.jpg" onclick="openImage(0)">
+    <img src="images/img2.jpg" onclick="openImage(1)">
+    <img src="images/img3.jpg" onclick="openImage(2)">
+    <img src="images/img4.jpg" onclick="openImage(3)">
+    <img src="images/img5.jpg" onclick="openImage(4)">
+    <img src="images/img6.jpg" onclick="openImage(5)">
+</div>
+
+<!-- Lightbox -->
+
+<div id="lightbox">
+
+<button id="prev" onclick="changeImage(-1)">❮</button>
+
+<img id="lightbox-img">
+
+<button id="next" onclick="changeImage(1)">❯</button>
+
+<span id="close" onclick="closeImage()">×</span>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
